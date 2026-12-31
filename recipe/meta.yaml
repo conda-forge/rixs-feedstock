@@ -18,6 +18,7 @@ requirements:
   host:
     - python {{ python_min }}
     - pip
+    - setuptools
   run:
     - python >={{ python_min }}
     - matplotlib-base
@@ -29,8 +30,8 @@ test:
   imports:
     - rixs
   requires:
-    - pytest
     - python {{ python_min }}
+    - pytest
   commands:
     - pytest --pyargs rixs.tests
 
